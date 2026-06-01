@@ -1,0 +1,31 @@
+# Compiled files
+*.o
+*.out
+*.a
+*.so
+*.dat
+*.log
+*.pdf
+*.tex
+*.d
+# Executables
+finite_temp_relaxer
+main
+individual/
+
+# Build directories
+build/
+cmake-build-*/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+
+# Editors
+.vscode/
+.idea/
+
+
+# Temporary files
+*~
+*.swp
