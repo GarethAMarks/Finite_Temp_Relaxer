@@ -1,7 +1,7 @@
 CXX ?= g++
-CXXFLAGS ?= -std=c++17 -O2
+CXXFLAGS ?= -std=c++17 -O3 -fopenmp
 CPPFLAGS ?=
-LDLIBS ?= -lm
+LDLIBS ?= -lm -fopenmp
 
 TARGET := finite_temp_relaxer
 SOURCES := main.cpp solver.cpp mathutils.cpp seed_shooter.cpp

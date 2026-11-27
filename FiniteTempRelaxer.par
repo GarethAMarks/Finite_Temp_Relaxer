@@ -1,7 +1,7 @@
 # Finite-temperature boson-star relaxation parameters
 # The parser accepts the same key = value syntax used elsewhere in the repo.
 
-n_gridpoints = 800
+n_gridpoints = 500
 rbar_min = 0.0
 rbar_max = 1.0
 
@@ -11,11 +11,12 @@ resolution_factor = 1.0
 
 G = 1.0
 mu = 1.0
-lambda = 10.0
+lambda = 3
 solitonic = 0
-sigma_scale = 1.0
+sigma_scale = 0.2
+qball_mode = 0
 
-sigma_central = 0.15
+sigma_central = 0.08048980782074401
 alpha_central = 1.0
 mu_chem_infty = 0.85
 
@@ -23,30 +24,32 @@ use_shooting_seed = 1
 seed_R = 200.0
 seed_n_gridpoints = 8001
 seed_eigen = 0
-seed_frequency_guess = 5.0
+seed_frequency_guess = 0.83345257019262
 seed_freq_epsilon = 1e-12
 seed_r_match_fac = 0.85
 
 first_thermalized_only = 0
-temperature_target = 1.0e-3
-temperature_step = 1e-4
-force_continue = 1
-decay_exponent = 100
+temperature_target = 0.002851171875
+temperature_step = 0.0002851171875
+force_continue = 0
+decay_exponent = 1000
 cph_epsilon = 1e-8
 pressure_interp_power = 2.0
-use_suppression_factor = 0
+use_suppression_factor = 1
+cutoff_percent = 99
 
 omega_target = 0.885
-omega_step = -0.0005
+omega_step =  -0.00015
 charge_step = 0.0001
 sigma_jump_on_fail = 4.0
 increment_omega = 0
-num_models = 2000
+num_models = 800
 
-max_newton_iterations = 80
-newton_tolerance = 1e-8
+max_newton_iterations = 60
+newton_tolerance = 1e-10
 jacobian_fd_step = 1e-8
 line_search_shrink = 0.5
 line_search_min_step = 1e-8
+solver_mode = 1# 0 = dense_legacy, 1 = block_banded
 
 output_profile = profile.dat
